@@ -8,7 +8,7 @@
 
 
 
-*** <a href="https://www.wattpad.com/story/402940936-earth-time" target="_blank" rel="noopener noreferrer">EARTH TIME</a> ***
+*** [EARTH TIME](https://www.wattpad.com/story/402940936-earth-time) ***
 
 ### Theme Song! 
 
