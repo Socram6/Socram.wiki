@@ -15,3 +15,5 @@ Matt Redman comes out of this English Revival movement and Hillsong as well, to 
 
 
 
+
+*Record Scratch* <a href="http://marcos-it.wikidot.com/forum:start">What's happening, Forum?</a>
